@@ -12,3 +12,4 @@ C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\D
 C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Debug\net10.0\MyFirstProgram.pdb
 C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Debug\net10.0\MyFirstProgram.genruntimeconfig.cache
 C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Debug\net10.0\ref\MyFirstProgram.dll
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Debug\net10.0\MyFirstProgram.sourcelink.json

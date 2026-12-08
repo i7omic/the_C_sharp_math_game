@@ -1,0 +1,15 @@
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\bin\Release\net10.0\MyFirstProgram.exe
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\bin\Release\net10.0\MyFirstProgram.deps.json
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\bin\Release\net10.0\MyFirstProgram.runtimeconfig.json
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\bin\Release\net10.0\MyFirstProgram.dll
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\bin\Release\net10.0\MyFirstProgram.pdb
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.AssemblyInfoInputs.cache
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.AssemblyInfo.cs
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.csproj.CoreCompileInputs.cache
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.sourcelink.json
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.dll
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\refint\MyFirstProgram.dll
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.pdb
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\MyFirstProgram.genruntimeconfig.cache
+C:\Users\tomic\OneDrive\Desktop\VS_Code\the_C_sharp_academy\MyFirstProgram\obj\Release\net10.0\ref\MyFirstProgram.dll
