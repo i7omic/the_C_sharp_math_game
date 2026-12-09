@@ -15,30 +15,32 @@ Console.WriteLine("------------------------------------------------");
 
 var gameSelected = Console.ReadLine();
 
-if(gameSelected.Trim().ToLower() == "a")
+switch(gameSelected.Trim().ToLower())
 {
-    AdditionGame("Addition game selected");
-}
-else if(gameSelected.Trim().ToLower() == "s")
-{
-    SubtractionGame("Subtraction game selected");
-}
-else if(gameSelected.Trim().ToLower() == "m")
-{
-    MultiplicationGame("Multiplcation game selected");
-}
-else if(gameSelected.Trim().ToLower() == "d")
-{
-    DivisionGame("Division game selected");
-}
-else if(gameSelected.Trim().ToLower() == "q")
-{
-    Console.WriteLine("Goodbye");
-    Environment.Exit(1);
-}
-else
-{
-    Console.WriteLine("Invalid Input");
+    case "a":
+        AdditionGame("Addition game selected");
+        break;
+
+    case "s":
+        SubtractionGame("Subtraction game selected");
+        break;
+    
+    case "m":
+        MultiplicationGame("Multiplcation game selected");
+        break;
+
+    case "d":
+        DivisionGame("Division game selected");
+        break;
+
+    case "q":
+        Console.WriteLine("Goodbye");
+        Environment.Exit(1);
+        break;
+
+    default:
+        Console.WriteLine("Invalid Input");
+        break;
 }
 
 
