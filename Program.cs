@@ -17,19 +17,19 @@ var gameSelected = Console.ReadLine();
 
 if(gameSelected.Trim().ToLower() == "a")
 {
-    Console.WriteLine("Addition game selected");
+    AdditionGame("Addition game selected");
 }
 else if(gameSelected.Trim().ToLower() == "s")
 {
-    Console.WriteLine("Subtraction game selected");
+    SubtractionGame("Subtraction game selected");
 }
 else if(gameSelected.Trim().ToLower() == "m")
 {
-    Console.WriteLine("Multiplication game selected");
+    MultiplicationGame("Multiplcation game selected");
 }
 else if(gameSelected.Trim().ToLower() == "d")
 {
-    Console.WriteLine("Division game selected");
+    DivisionGame("Division game selected");
 }
 else if(gameSelected.Trim().ToLower() == "q")
 {
@@ -39,4 +39,22 @@ else if(gameSelected.Trim().ToLower() == "q")
 else
 {
     Console.WriteLine("Invalid Input");
+}
+
+
+void AdditionGame(string gameName)
+{
+    Console.WriteLine(gameName);
+}
+void SubtractionGame(string gameName)
+{
+    Console.WriteLine(gameName);   
+}
+void MultiplicationGame(string gameName)
+{
+    Console.WriteLine(gameName);
+}
+void DivisionGame(string gameName)
+{
+    Console.WriteLine(gameName);
 }
